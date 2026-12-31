@@ -18,6 +18,8 @@ Or paste this into Claude Code, Codex, Cursor or any other agent: `set up twok -
 
 Six AI readers look for bugs in a pull request, each with its own question. Two checks drop the weak ones. [How it works, and how it was measured next to other tools](https://twok.ai/use-cases/pull-request-review).
 
+[See it on a real pull request](https://github.com/alexandre-sarfati/supacrm/pull/9): we removed a lock on purpose, and the bot found it. It runs from [one workflow file](https://github.com/alexandre-sarfati/supacrm/blob/main/.github/workflows/twok-review.yml).
+
 ```sh
 curl -fsSL https://twok.ai/install.sh | sh -s -- add review-pull-requests
 ```
